@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+  <test name="Test">
+    <classes>
+      <class name="com.automation.tests.BaseTest"/>
+      <class name="com.automation.tests.HomePageTest"/>
+      <class name="com.automation.tests.LoginTest"/>
+      <class name="com.automation.tests.RegistrationTest"/>
+	  <class name="com.automation.tests.ProductTest"/>
+	  <class name="com.automation.tests.CartTest"/>
+
+	  
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
